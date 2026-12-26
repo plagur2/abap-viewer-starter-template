@@ -1,0 +1,7 @@
+@EndUserText.label : 'Sample Orders Table'
+define table zsample_orders {
+  key order_id : char10 not null;
+  customer     : char30;
+  amount       : int4;
+  status       : zde_zsample_status;
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DOMA">
+  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0"><asx:values>
+    <DD01V><DOMNAME>ZD_ZSAMPLE_STATUS</DOMNAME><DDLANGUAGE>E</DDLANGUAGE><DATATYPE>CHAR</DATATYPE><LENG>000010</LENG><DDTEXT>Order Status</DDTEXT></DD01V>
+    <DD07V_TAB>
+      <DD07V><DOMVALUE_L>OPEN</DOMVALUE_L><DDTEXT>Open Order</DDTEXT></DD07V>
+      <DD07V><DOMVALUE_L>APPROVED</DOMVALUE_L><DDTEXT>Approved</DDTEXT></DD07V>
+      <DD07V><DOMVALUE_L>CLOSED</DOMVALUE_L><DDTEXT>Closed</DDTEXT></DD07V>
+    </DD07V_TAB>
+  </asx:values></asx:abap>
+</abapGit>

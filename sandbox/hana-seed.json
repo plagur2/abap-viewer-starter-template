@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0",
+  "system": {
+    "sysid": "DEV",
+    "mandt": "100",
+    "uname": "DEVELOPER",
+    "langu": "E"
+  },
+  "tables": {
+    "ZSAMPLE_ORDERS": {
+      "keys": [
+        "ORDER_ID"
+      ],
+      "description": "Sample Orders Table",
+      "rows": [
+        {
+          "ORDER_ID": "ORD-0001",
+          "CUSTOMER": "ACME Corp",
+          "AMOUNT": 150,
+          "STATUS": "OPEN"
+        },
+        {
+          "ORDER_ID": "ORD-0002",
+          "CUSTOMER": "Globex Ltd",
+          "AMOUNT": 200,
+          "STATUS": "OPEN"
+        },
+        {
+          "ORDER_ID": "ORD-0003",
+          "CUSTOMER": "Initech",
+          "AMOUNT": 500,
+          "STATUS": "APPROVED"
+        }
+      ]
+    }
+  },
+  "mockFunctionModules": {},
+  "scenarios": [
+    {
+      "id": "sample-summary",
+      "title": "Get OPEN Orders Summary",
+      "className": "ZCL_ZSAMPLE_SERVICE",
+      "methodName": "ZIF_ZSAMPLE_SERVICE~GET_SUMMARY",
+      "inputs": {
+        "IV_STATUS": "OPEN"
+      }
+    },
+    {
+      "id": "sample-approve",
+      "title": "Approve Order ORD-0001 (updates HANA DB)",
+      "className": "ZCL_ZSAMPLE_SERVICE",
+      "methodName": "ZIF_ZSAMPLE_SERVICE~APPROVE_ORDER",
+      "inputs": {
+        "IV_ORDER_ID": "ORD-0001"
+      }
+    }
+  ]
+}
